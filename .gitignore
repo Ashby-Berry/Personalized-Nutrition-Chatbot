@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials and environment variables
+.env
+.env.*
+*.key
+*.pem
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS-generated files
+.DS_Store
+
+# Local application data and logs
+.open-webui/
+*.log
+
+# Private classroom recordings
+*.m4a

@@ -1,0 +1,2 @@
+# Nutrition rules
+Adult educational estimates. Goal factors: cutting 0.85 (subject to API and BMR floors), maintenance/recomposition 1.0, lean bulk 1.05, bulk 1.10. Maintenance 20/50/30 protein/carbs/fat. Other goals: lifters 2.2 g/kg protein for cutting/recomposition, 2.0 for bulking; non-lifters midpoint of API protein range. Fat 25%, carbs residual. Reject unsafe macro inputs; clinical screening pending. Allergy requests conservatively withhold unverified recipes.
